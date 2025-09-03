@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    background-color: rgb(7, 2, 36);
+    color: rgb(5, 2, 31);
+    padding: 30px;
+    align-items: center
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    font-size: 1.5rem;
+    padding-left: 40 px;
+
+
+}
+
+section {
+
+    justify-content: left;
+    font-size: 30px;
+    color: rgb(244, 242, 236);
+
+}
+
+.imagem img {
+    width: 500px;
+
+
+}
+
+.texto {
+    font-size: 80px;
+    color: rgb(197, 160, 80);
+
+    .texto2 {
+        font-size: 20px;
+        color: rgb(196, 194, 190);
+        justify-content: right;
+        padding-left: 400px;
+    }
+
+}
+
+
+body {
+    background-color: rgb(7, 7, 60);
+}
